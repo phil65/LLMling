@@ -1,5 +1,11 @@
 # LLMling
 
+> [!WARNING]
+> **No longer maintained (archived December 2026).** LLMling's ideas live on in
+> [agentpool](https://github.com/phil65/agentpool): the same resource loaders (`path`, `text`,
+> `cli`, `source`, `callable`), prompts (static, file, function) and toolsets (`openapi`,
+> `entry_points`, `custom`) are part of its YAML configuration. Existing releases stay on PyPI.
+
 [![PyPI License](https://img.shields.io/pypi/l/LLMling.svg)](https://pypi.org/project/LLMling/)
 [![Package status](https://img.shields.io/pypi/status/LLMling.svg)](https://pypi.org/project/LLMling/)
 [![Monthly downloads](https://img.shields.io/pypi/dm/LLMling.svg)](https://pypi.org/project/LLMling/)
